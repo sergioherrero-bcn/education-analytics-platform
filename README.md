@@ -7,7 +7,7 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
-> Full-stack analytics platform for secondary education centers. Interactive dashboards for academic performance, attendance tracking, and competency assessment â€” powered by a Python ETL pipeline and R/Shiny frontend.
+> Full-stack analytics platform for secondary education centers. Interactive dashboards for academic performance, attendance tracking, and competency assessment — powered by a Python ETL pipeline and R/Shiny frontend.
 
 🔗 — **[Live Demo](https://gdhrur-sergio-herrero.shinyapps.io/tfg_bi_educatiu/)** · Demo credentials: `avalua_tfg` / `uoc_tfg`
 
@@ -21,7 +21,7 @@
 
 This platform provides education professionals with a data-driven tool to monitor and analyze student outcomes across multiple dimensions: academic grades, attendance patterns, and standardized competency test results.
 
-Built as a complete data application â€” from database design and ETL pipeline through to interactive dashboards â€” it demonstrates end-to-end ownership of the full data stack.
+Built as a complete data application — from database design and ETL pipeline through to interactive dashboards — it demonstrates end-to-end ownership of the full data stack.
 
 ### Key Features
 
@@ -36,7 +36,7 @@ Built as a complete data application â€” from database design and ETL pipel
 
 ![DB Diagram](docs/screenshots/Esquema_BD.png)
 
-All tables include proper constraints: foreign keys with cascade rules, unique constraints for business rules (e.g., one grade per student/subject/trimester), and check constraints for data validation (grade range 0â€“10, trimester 1â€“3, gender values).
+All tables include proper constraints: foreign keys with cascade rules, unique constraints for business rules (e.g., one grade per student/subject/trimester), and check constraints for data validation (grade range 0—10, trimester 1—3, gender values).
 
 ## Tech Stack
 
@@ -144,7 +144,7 @@ Analyze standardized assessment results with demographic breakdowns (gender, sch
 
 ## Design Decisions
 
-- **Dual data source** (PostgreSQL / Parquet): makes the app deployable anywhere â€” from a Docker stack to shinyapps.io without a database
+- **Dual data source** (PostgreSQL / Parquet): makes the app deployable anywhere — from a Docker stack to shinyapps.io without a database
 - **Shiny modules**: each tab is an independent module with its own UI/Server, enabling parallel development and testing
 - **SQLAlchemy ORM** for the ETL: provides schema validation, relationship management, and a clean Python API over raw SQL
 - **Parquet as interchange format**: columnar storage with compression, fast reads from R via Arrow, ideal for analytical workloads
