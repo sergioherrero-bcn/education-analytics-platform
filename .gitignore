@@ -1,0 +1,53 @@
+# === R / RStudio ===
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+rsconnect/
+
+# renv
+renv/library/
+renv/staging/
+renv/python/
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+.env
+*.egg-info/
+dist/
+build/
+
+# === Testing ===
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# === Data ===
+data/raw_data/*.csv
+etl_pipeline/data/raw_data/*.csv
+
+# === IDE ===
+.vscode/
+.idea/
+*.iml
+
+# === OS ===
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# === Docker ===
+# Don't ignore docker-compose.yml or Dockerfile
+
+# === Logs ===
+*.log
+
+# === Temp ===
+*.tmp
+*.temp
